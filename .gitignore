@@ -1,0 +1,32 @@
+# Data and outputs
+CRIC/
+outputs_cric_inference/
+
+# Model weights / checkpoints
+cervical_cell_sem_seg/trained_models/
+**/*.pth
+**/*.pt
+**/*.ckpt
+**/*.onnx
+
+# Archives
+**/*.zip
+**/*.tar
+**/*.tar.gz
+**/*.7z
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
